@@ -1,0 +1,10 @@
+venv/
+modelos/
+fotos/
+resultados/
+__pycache__/
+*.pyc
+*.jpg
+*.jpeg
+*.png
+*.task
